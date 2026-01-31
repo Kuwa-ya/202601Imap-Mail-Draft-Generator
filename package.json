@@ -1,0 +1,30 @@
+{
+  "name": "imap-mail-draft-generator",
+  "version": "1.0.0",
+  "description": "IMAP経由でメール下書きを自動生成するNode.js CLIツール",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "ts-node src/main.ts",
+    "list-mailboxes": "ts-node src/listMailboxes.ts"
+  },
+  "keywords": [
+    "imap",
+    "email",
+    "draft",
+    "mail"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-imap": "^0.9.6",
+    "mailparser": "^3.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/node-imap": "^0.9.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}

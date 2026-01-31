@@ -1,0 +1,26 @@
+{
+  "imap": {
+    "host": "imap.example.com",
+    "port": 993,
+    "secure": true,
+    "user": "user@example.com",
+    "password": "********"
+  },
+  "draftsFolder": "Drafts",
+  "from": {
+    "name": "送信者名",
+    "email": "sender@example.com"
+  },
+  "subject": "件名テンプレート（{{Name}}様宛）",
+  "template": "default.txt",
+  "csv": {
+    "path": "data/recipients.csv",
+    "encoding": "utf8"
+  },
+  "duplicateCheck": {
+    "enabled": true,
+    "processedFile": "logs/processed.jsonl"
+  },
+  "enableHtmlLinks": true,
+  "verbose": true
+}
